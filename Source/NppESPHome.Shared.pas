@@ -326,7 +326,7 @@ procedure ReplaceBitmapHue(ABitmap: Vcl.Graphics.TBitmap; const SourceColor: TAl
   const MinSaturation: Single = 0.15);
 procedure PopulateBlackImageCollection(ASource, ADest: TImageCollection);
 
-procedure AssignWindowIcon(AIcon: TIcon);
+procedure AssignWindowIcon(AIcon: TIcon; IconName: string = csIconWindow);
 procedure AssignImageResources(AVirtualImage: TVirtualImage); overload;
 procedure AssignImageResources(AVirtualImageList: TVirtualImageList); overload;
 
@@ -2232,7 +2232,7 @@ end;
 // Purpose: Assigns an icon to a Windows form/dialog based on the application's
 // current theme.
 // *****************************************************************************
-procedure AssignWindowIcon(AIcon: TIcon);
+procedure AssignWindowIcon(AIcon: TIcon; IconName: string = csIconWindow);
 var
   Icon: TIcon;
   Images: TVirtualImageList;
@@ -2247,7 +2247,7 @@ begin
     Images.AutoFill := True;
 
     // Extract the specific 'window' icon and copy it to the provided AIcon
-    Images.GetIcon(Images.GetIndexByName(csIconWindow), Icon);
+    Images.GetIcon(Images.GetIndexByName(IconName), Icon);
     AIcon.Assign(Icon);
   finally
     Icon.Free;

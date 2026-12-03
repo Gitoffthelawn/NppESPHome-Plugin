@@ -40,6 +40,8 @@ object FormConsole: TFormConsole
     OnKeyDown = RichEditConsoleKeyDown
     OnKeyPress = RichEditConsoleKeyPress
     OnSelectionChange = RichEditConsoleSelectionChange
+    ExplicitWidth = 714
+    ExplicitHeight = 219
   end
   object PanelCommands: TPanel
     Left = 0
@@ -53,15 +55,16 @@ object FormConsole: TFormConsole
     ParentBackground = False
     ParentColor = True
     TabOrder = 1
+    ExplicitWidth = 714
     object SpeedButtonStop: TSpeedButton
-      Left = 650
+      Left = 648
       Top = 0
       Width = 68
       Height = 35
       Hint = 'Stops the current running command.'
       Align = alRight
       Caption = 'Stop'
-      ImageIndex = 53
+      ImageIndex = 46
       ImageName = 'stop'
       Images = VirtualImageList
       Flat = True
@@ -77,7 +80,7 @@ object FormConsole: TFormConsole
       ExplicitLeft = 652
     end
     object SpeedButtonClear: TSpeedButton
-      Left = 582
+      Left = 580
       Top = 0
       Width = 68
       Height = 35
@@ -92,14 +95,14 @@ object FormConsole: TFormConsole
       ExplicitLeft = 584
     end
     object SpeedButtonSave: TSpeedButton
-      Left = 502
+      Left = 500
       Top = 0
       Width = 80
       Height = 35
       Hint = 'Saves the console output to a file.'
       Align = alRight
       Caption = 'Save'
-      ImageIndex = 47
+      ImageIndex = 40
       ImageName = 'save'
       Images = VirtualImageList
       Enabled = False
@@ -109,7 +112,7 @@ object FormConsole: TFormConsole
       ExplicitLeft = 504
     end
     object SpeedButtonCopy: TSpeedButton
-      Left = 422
+      Left = 420
       Top = 0
       Width = 80
       Height = 35
@@ -126,14 +129,14 @@ object FormConsole: TFormConsole
       ExplicitLeft = 424
     end
     object SpeedButtonSelectAll: TSpeedButton
-      Left = 324
+      Left = 322
       Top = 0
       Width = 98
       Height = 35
       Hint = 'Selects all console output.'
       Align = alRight
       Caption = 'Select all'
-      ImageIndex = 50
+      ImageIndex = 43
       ImageName = 'selectall'
       Images = VirtualImageList
       Flat = True
@@ -142,7 +145,7 @@ object FormConsole: TFormConsole
       ExplicitLeft = 326
     end
     object SpeedButtonFollow: TSpeedButton
-      Left = 236
+      Left = 234
       Top = 0
       Width = 80
       Height = 35
@@ -152,7 +155,7 @@ object FormConsole: TFormConsole
       GroupIndex = 1
       Down = True
       Caption = 'Follow'
-      ImageIndex = 48
+      ImageIndex = 41
       ImageName = 'scrolldown'
       Images = VirtualImageList
       Flat = True
@@ -161,7 +164,7 @@ object FormConsole: TFormConsole
       ExplicitLeft = 238
     end
     object PanelSpace: TPanel
-      Left = 316
+      Left = 314
       Top = 0
       Width = 8
       Height = 35
@@ -169,7 +172,7 @@ object FormConsole: TFormConsole
       BevelOuter = bvNone
       ParentColor = True
       TabOrder = 0
-      ExplicitLeft = 314
+      ExplicitLeft = 312
     end
     object PanelIndicator: TPanel
       Left = 0
@@ -193,7 +196,7 @@ object FormConsole: TFormConsole
     object PanelSession: TPanel
       Left = 36
       Top = 0
-      Width = 200
+      Width = 198
       Height = 35
       Align = alClient
       BevelOuter = bvNone
@@ -201,11 +204,11 @@ object FormConsole: TFormConsole
       ParentBackground = False
       ParentColor = True
       TabOrder = 2
-      ExplicitWidth = 198
+      ExplicitWidth = 196
       object LabelTitle: TLabel
         Left = 6
         Top = 0
-        Width = 194
+        Width = 192
         Height = 17
         Align = alTop
         AutoSize = False
@@ -223,7 +226,7 @@ object FormConsole: TFormConsole
       object LabelStatus: TLabel
         Left = 6
         Top = 17
-        Width = 194
+        Width = 192
         Height = 18
         Align = alClient
         AutoSize = False
@@ -372,183 +375,153 @@ object FormConsole: TFormConsole
       end
       item
         CollectionIndex = 23
-        CollectionName = 'mc_bk72xx'
-        Name = 'mc_bk72xx'
-      end
-      item
-        CollectionIndex = 24
-        CollectionName = 'mc_esp32'
-        Name = 'mc_esp32'
-      end
-      item
-        CollectionIndex = 25
-        CollectionName = 'mc_esp8266'
-        Name = 'mc_esp8266'
-      end
-      item
-        CollectionIndex = 26
-        CollectionName = 'mc_host'
-        Name = 'mc_host'
-      end
-      item
-        CollectionIndex = 27
-        CollectionName = 'mc_ln882x'
-        Name = 'mc_ln882x'
-      end
-      item
-        CollectionIndex = 28
-        CollectionName = 'mc_rp2040'
-        Name = 'mc_rp2040'
-      end
-      item
-        CollectionIndex = 29
-        CollectionName = 'mc_rtl87xx'
-        Name = 'mc_rtl87xx'
-      end
-      item
-        CollectionIndex = 30
         CollectionName = 'mi_bk72xx'
         Name = 'mi_bk72xx'
       end
       item
-        CollectionIndex = 31
+        CollectionIndex = 24
         CollectionName = 'mi_esp32'
         Name = 'mi_esp32'
       end
       item
-        CollectionIndex = 32
+        CollectionIndex = 25
         CollectionName = 'mi_esp8266'
         Name = 'mi_esp8266'
       end
       item
-        CollectionIndex = 33
+        CollectionIndex = 26
         CollectionName = 'mi_host'
         Name = 'mi_host'
       end
       item
-        CollectionIndex = 34
+        CollectionIndex = 27
         CollectionName = 'mi_ln882x'
         Name = 'mi_ln882x'
       end
       item
-        CollectionIndex = 35
+        CollectionIndex = 28
         CollectionName = 'mi_rp2040'
         Name = 'mi_rp2040'
       end
       item
-        CollectionIndex = 36
+        CollectionIndex = 29
         CollectionName = 'mi_rtl87xx'
         Name = 'mi_rtl87xx'
       end
       item
-        CollectionIndex = 37
+        CollectionIndex = 30
         CollectionName = 'more'
         Name = 'more'
       end
       item
-        CollectionIndex = 38
+        CollectionIndex = 31
         CollectionName = 'none'
         Name = 'none'
       end
       item
-        CollectionIndex = 39
+        CollectionIndex = 32
         CollectionName = 'npp'
         Name = 'npp'
       end
       item
-        CollectionIndex = 40
+        CollectionIndex = 33
         CollectionName = 'nppesphome'
         Name = 'nppesphome'
       end
       item
-        CollectionIndex = 41
+        CollectionIndex = 34
         CollectionName = 'open'
         Name = 'open'
       end
       item
-        CollectionIndex = 42
+        CollectionIndex = 35
         CollectionName = 'project'
         Name = 'project'
       end
       item
-        CollectionIndex = 43
+        CollectionIndex = 36
         CollectionName = 'refreshusb'
         Name = 'refreshusb'
       end
       item
-        CollectionIndex = 44
+        CollectionIndex = 37
         CollectionName = 'removedep'
         Name = 'removedep'
       end
       item
-        CollectionIndex = 45
+        CollectionIndex = 38
         CollectionName = 'removeprj'
         Name = 'removeprj'
       end
       item
-        CollectionIndex = 46
+        CollectionIndex = 39
         CollectionName = 'run'
         Name = 'run'
       end
       item
-        CollectionIndex = 47
+        CollectionIndex = 40
         CollectionName = 'save'
         Name = 'save'
       end
       item
-        CollectionIndex = 48
+        CollectionIndex = 41
         CollectionName = 'scrolldown'
         Name = 'scrolldown'
       end
       item
-        CollectionIndex = 49
+        CollectionIndex = 42
         CollectionName = 'select'
         Name = 'select'
       end
       item
-        CollectionIndex = 50
+        CollectionIndex = 43
         CollectionName = 'selectall'
         Name = 'selectall'
       end
       item
-        CollectionIndex = 51
+        CollectionIndex = 44
         CollectionName = 'serial'
         Name = 'serial'
       end
       item
-        CollectionIndex = 52
+        CollectionIndex = 45
         CollectionName = 'showhide'
         Name = 'showhide'
       end
       item
-        CollectionIndex = 53
+        CollectionIndex = 46
         CollectionName = 'stop'
         Name = 'stop'
       end
       item
-        CollectionIndex = 54
+        CollectionIndex = 47
         CollectionName = 'terminal'
         Name = 'terminal'
       end
       item
-        CollectionIndex = 55
+        CollectionIndex = 48
         CollectionName = 'upgrade'
         Name = 'upgrade'
       end
       item
-        CollectionIndex = 56
+        CollectionIndex = 49
         CollectionName = 'upload'
         Name = 'upload'
       end
       item
-        CollectionIndex = 57
+        CollectionIndex = 50
         CollectionName = 'wifi'
         Name = 'wifi'
       end
       item
-        CollectionIndex = 58
+        CollectionIndex = 51
         CollectionName = 'window'
         Name = 'window'
+      end
+      item
+        CollectionIndex = 52
+        CollectionName = 'config'
+        Name = 'config'
       end>
     ImageCollection = Resources.StandardImages
     PreserveItems = True

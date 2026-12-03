@@ -2035,7 +2035,7 @@ var
 begin
   inherited ToggleDarkMode;
 
-  AssignWindowIcon(Icon);
+  AssignWindowIcon(Icon, 'console');
   AssignImageResources(VirtualImageList);
 
   if Plugin.IsDarkModeEnabled then

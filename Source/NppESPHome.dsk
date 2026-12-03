@@ -1,37 +1,50 @@
 ﻿[Closed Files]
-File_0=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.Plugin.pas',0,1,522,114,562,0,0,{{201,0}
-File_1=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormProjects.pas',0,1,711,5,724,0,0,,
-File_2=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormToolbar.pas',0,1,1,1,1,0,0,,
-File_3=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.Shared.pas',0,1,274,149,64,0,0,,
-File_4=TSourceModule,'c:\program files (x86)\embarcadero\studio\37.0\SOURCE\VCL\Vcl.Dialogs.pas',0,1,4966,1,5015,0,0,,
-File_5=TSourceModule,'c:\program files (x86)\embarcadero\studio\37.0\SOURCE\RTL\SYS\System.pas',0,1,26620,1,26666,0,0,,
-File_6=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormSelectProject.pas',0,1,1,17,13,0,0,,
-File_7=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormConfiguration.pas',0,1,758,77,792,0,0,,
-File_8=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormAbout.pas',0,1,1,1,1,0,0,,
-File_9=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\Npp.Vcl.Forms.pas',0,1,41,1,50,0,0,,
-File_10=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\FileVersionInfo.pas',0,1,1,1,1,0,0,,
-File_11=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormConfiguration.dfm',0,1,1040,16,1090,0,0,,
-File_12=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Resources\Toolbar\ShowHide_Light.ico',0,1,1,1,1,0,0,,
-File_13=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Resources\Toolbar\ShowHide_Dark.ico',0,1,1,1,1,0,0,,
-File_14=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Resources\Toolbar\ShowHide.bmp',0,1,1,1,1,0,0,,
+File_0=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormProjects.pas',0,1,711,5,724,0,0,,
+File_1=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormToolbar.pas',0,1,1,1,1,0,0,,
+File_2=TSourceModule,'c:\program files (x86)\embarcadero\studio\37.0\SOURCE\VCL\Vcl.Dialogs.pas',0,1,4966,1,5015,0,0,,
+File_3=TSourceModule,'c:\program files (x86)\embarcadero\studio\37.0\SOURCE\RTL\SYS\System.pas',0,1,26620,1,26666,0,0,,
+File_4=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormSelectProject.pas',0,1,1,17,13,0,0,,
+File_5=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormConfiguration.pas',0,1,758,77,792,0,0,,
+File_6=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormAbout.pas',0,1,1,1,1,0,0,,
+File_7=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\Npp.Vcl.Forms.pas',0,1,41,1,50,0,0,,
+File_8=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\FileVersionInfo.pas',0,1,1,1,1,0,0,,
+File_9=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormConfiguration.dfm',0,1,1040,16,1090,0,0,,
+File_10=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Resources\Toolbar\ShowHide_Light.ico',0,1,1,1,1,0,0,,
+File_11=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Resources\Toolbar\ShowHide_Dark.ico',0,1,1,1,1,0,0,,
+File_12=TSourceModule,'H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Resources\Toolbar\ShowHide.bmp',0,1,1,1,1,0,0,,
 
 [Modules]
-Module0=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\Npp.Plugin.pas
-Module1=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\Npp.Toolbar.pas
-Count=2
+Module0=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormConsole.pas
+Module1=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.Plugin.pas
+Module2=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\Npp.Plugin.pas
+Module3=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.Shared.pas
+Module4=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\Npp.Toolbar.pas
+Count=5
 EditWindowCount=1
 
+[H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormConsole.pas]
+ModuleType=TSourceModule
+
+[H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.Plugin.pas]
+ModuleType=TSourceModule
+
 [H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\Npp.Plugin.pas]
+ModuleType=TSourceModule
+
+[H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.Shared.pas]
 ModuleType=TSourceModule
 
 [H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\Npp.Toolbar.pas]
 ModuleType=TSourceModule
 
 [EditWindow0]
-ViewCount=2
-CurrentEditView=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\Npp.Plugin.pas
+ViewCount=5
+CurrentEditView=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormConsole.pas
 View0=0
 View1=1
+View2=2
+View3=3
+View4=4
 PercentageSizes=1
 Create=1
 Visible=1
@@ -45,8 +58,8 @@ MaxLeft=-1
 MaxTop=-1
 ClientWidth=9948
 ClientHeight=9386
-TBDockHeight=3710
-LRDockWidth=3018
+TBDockHeight=9386
+LRDockWidth=9948
 Dockable=1
 StayOnTop=0
 DockedToMainForm=1
@@ -59,8 +72,8 @@ RightPanelSize=1997
 RightPanelClients=DockSite2,DockSite4
 RightPanelData=000008000101000000000D1400000000000001CD0700000000000001000000003E13000009000000446F636B53697465320100000000A523000009000000446F636B5369746534FFFFFFFF
 BottomPanelSize=0
-BottomPanelClients=DockSite1,MessageView
-BottomPanelData=0000080001020200000009000000446F636B53697465310F0000004D65737361676556696577466F726D1534000000000000022606000000000000FFFFFFFF
+BottomPanelClients=MessageView,DockSite1
+BottomPanelData=000008000102020000000F0000004D65737361676556696577466F726D09000000446F636B53697465311534000000000000022606000000000000FFFFFFFF
 BottomMiddlePanelSize=0
 BottomMiddlePanelClients=DockSite0,GraphDrawingModel
 BottomMiddelPanelData=0000080001020200000009000000446F636B536974653010000000477261706844726177696E67566965779B1D00000000000002F206000000000000FFFFFFFF
@@ -77,6 +90,39 @@ Bookmarks=
 EditViewName=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\Npp.Plugin.pas
 
 [View1]
+CustomEditViewType=TEditView
+Module=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormConsole.pas
+CursorX=78
+CursorY=2044
+TopLine=1997
+LeftCol=1
+Elisions=
+Bookmarks=
+EditViewName=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.FormConsole.pas
+
+[View2]
+CustomEditViewType=TEditView
+Module=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.Plugin.pas
+CursorX=114
+CursorY=562
+TopLine=522
+LeftCol=1
+Elisions={{201,0},{395,11},{'Callback Wrappers'}}
+Bookmarks=
+EditViewName=Borland.FormDesignerView
+
+[View3]
+CustomEditViewType=TEditView
+Module=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.Shared.pas
+CursorX=11
+CursorY=329
+TopLine=287
+LeftCol=1
+Elisions=
+Bookmarks=
+EditViewName=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Source\NppESPHome.Shared.pas
+
+[View4]
 CustomEditViewType=TEditView
 Module=H:\Documenti\Embarcadero\Studio\Projects\NppESPHome\Lib\Npp.Toolbar.pas
 CursorX=1
@@ -222,7 +268,7 @@ ClientWidth=1896
 ClientHeight=5195
 PixelsPerInch=120
 MonitorNum=0
-TBDockHeight=3538
+TBDockHeight=9014
 LRDockWidth=1896
 Dockable=1
 StayOnTop=0
@@ -237,11 +283,11 @@ State=0
 Left=0
 Top=0
 Width=1997
-Height=3362
+Height=9038
 MaxLeft=-1
 MaxTop=-1
 ClientWidth=1997
-ClientHeight=3362
+ClientHeight=9038
 TBDockHeight=5957
 LRDockWidth=2510
 Dockable=1
@@ -442,11 +488,11 @@ State=0
 Left=0
 Top=0
 Width=1997
-Height=3362
+Height=9038
 MaxLeft=-1
 MaxTop=-1
 ClientWidth=1997
-ClientHeight=3362
+ClientHeight=9038
 TBDockHeight=4881
 LRDockWidth=7148
 Dockable=1
@@ -627,7 +673,7 @@ ClientWidth=1997
 ClientHeight=4848
 PixelsPerInch=120
 MonitorNum=0
-TBDockHeight=3538
+TBDockHeight=9014
 LRDockWidth=1997
 Dockable=1
 StayOnTop=0
@@ -653,7 +699,7 @@ ClientWidth=1896
 ClientHeight=3800
 PixelsPerInch=120
 MonitorNum=0
-TBDockHeight=3538
+TBDockHeight=9014
 LRDockWidth=1896
 Dockable=1
 StayOnTop=0
@@ -679,7 +725,7 @@ ClientWidth=1997
 ClientHeight=4148
 PixelsPerInch=120
 MonitorNum=0
-TBDockHeight=3538
+TBDockHeight=9014
 LRDockWidth=1997
 Dockable=1
 StayOnTop=0
